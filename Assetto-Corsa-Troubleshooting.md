@@ -3,4 +3,16 @@ What follows is a list of common crash error messages that will appear once Asse
 
 
 ## Race Cancelled
-![](https://imgur.com/nUmLPkn)
+![](https://i.imgur.com/nUmLPkn.png)
+
+Probable cause:
+* Outdated Custom Shaders Patch.
+* Lost connection to Steam.
+* Using a mod that needs DLC/other dependencies which are missing. 
+
+
+# Reading the log.txt file
+
+Assetto Corsa outputs a very detailed log that will help you determine the cause of most errors described above as well as diagnose other crashes that don't give any errors through CM.
+
+The file can be found in `C:\Users\USERNAME\Documents\Assetto Corsa\logs`
