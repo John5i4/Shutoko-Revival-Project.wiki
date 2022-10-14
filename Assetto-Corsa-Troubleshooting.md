@@ -1,29 +1,43 @@
 # Content Manager error messages
 What follows is a list of common crash error messages that will appear once Assetto Corsa crashes. Some of these crashes and their fixes will be specific to the SRP track mod but most are true regardless of the mods used.
 
+Look at the name/screenshot of the error message and once you find yours, click "Probable causes" under the screenshot to get a list of potential causes and fixes.
+
 If you cannot see the specific error you are having, you need to have a look at AC's logs directly in order to find what's wrong. [You can learn how to do that in this section](https://github.com/John5i4/Shutoko-Revival-Project/wiki/Assetto-Corsa-Troubleshooting/_edit#reading-the-logtxt-file).
 
 
 ## Race Cancelled
 ![](https://i.imgur.com/nUmLPkn.png)
 
-Probable cause:
+<details>
+<summary>Probable causes:</summary>
+
 1. Outdated Custom Shaders Patch. Fix: You need to update your CSP to the latest version.
+
 2. Lost connection to Steam. Fix: Restart Steam and make sure you are signed in the correct profile.
+
 3. Using a mod that needs DLC/other dependencies which are missing. Fix: You need to get the DLC/dependencies the mod needs. Once you do, restart Content Manager. See ["Reading the log.txt file" to find the exact mod that causes the crash.](https://github.com/John5i4/Shutoko-Revival-Project/wiki/Assetto-Corsa-Troubleshooting/_edit#reading-the-logtxt-file)
+</details>
 
 ## Content Manager couldn't find out what's wrong
 ![](https://i.imgur.com/jgIizsz.png)
 
-Probable cause:
-1. Incorrect installation of a mod. Fix: Most good mods will have installation instructions. If they don't, the safest way is to use 7zip to extract the files to the correct AC folders. If you don't know what mod causes the crash, see ["Reading the log.txt file" to find the exact mod that causes the crash.](https://github.com/John5i4/Shutoko-Revival-Project/wiki/Assetto-Corsa-Troubleshooting/_edit#reading-the-logtxt-file) 
+<details>
+<summary>Probable causes:</summary>
+
+1. Incorrect installation of a mod. Fix: Most good mods will have installation instructions. If they don't, the safest way is to use 7zip to extract the files to the correct AC folders. If you don't know what mod causes the crash, see ["Reading the log.txt file" to find the exact mod that causes the crash.](https://github.com/John5i4/Shutoko-Revival-Project/wiki/Assetto-Corsa-Troubleshooting/_edit#reading-the-logtxt-file)
+ 
 2. Hardware limitation. Some tracks, like SRP for example, are hard to run, especially on multiplayer. Fix: Make sure your PC meets the minimum specs of the mod.
+</details>
 
 ## crtexe.c (618): __tmailCRTStartup
 ![](https://i.imgur.com/OCmLaur.png)
 
-Probable cause:
+<details>
+<summary>Probable causes:</summary>
+
 1. Outdated Custom Shaders Patch version. Fix: Update your CSP to the latest version.
+</details>
   
 ***
 
@@ -35,7 +49,8 @@ The file can be found in `C:\Users\USERNAME\Documents\Assetto Corsa\logs`. You n
 
 AC generates a new copy of the log file every time it crashes, overwriting the old one. For this reason **if you want to use the log file to troubleshoot a crash, the crash must have happened in the last time you tried to run the game.** If you had another session which didn't crash, the log file is useless.
 
-The following is a shortened example of a complete log file:
+<details>
+<summary>Click here to see an example of a log file. You should use your own but this will do too.</summary>
 
 ```
 Hello there! This is Custom Shaders Patch, 0.1.78. All hooks are set and ready to work.
@@ -267,12 +282,12 @@ TRACK=shuto_revival_project_beta
 
 [REMOTE]
 ACTIVE=0
-GUID=76561199220446302
+GUID=
 NAME=poop
 PASSWORD=
 REQUESTED_CAR=ks_porsche_panamera
-SERVER_HTTP_PORT=8381
-SERVER_IP=51.75.146.60
+SERVER_HTTP_PORT=
+SERVER_IP=XX.XX.XXX.XX
 SERVER_NAME=
 SERVER_PORT=9800
 TEAM=
@@ -363,6 +378,7 @@ ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF8296A477C)
 ERROR: SymGetSymFromAddr64, GetLastError: 487 (Address: 00007FF82BB6485B)
 00007FF82BB6485B (ntdll): (filename not available): (function-name not available)
 ```
+</details>
 
 Many parts of an actual log file are omitted here on purpose, since the file is very long.
 
@@ -375,4 +391,76 @@ On the very top of the file you will see the version of CSP that the game is try
 
 ```Hello there! This is Custom Shaders Patch, 0.1.78. All hooks are set and ready to work.```
 
-Many errors are caused by outdated
+Many errors are caused by outdated CSP installations so check <https://acstuff.ru/patch/> and get the **latest version** - not the "recommended" one.
+
+### Steam information
+```Steam Name: "your steam name"
+Steam ID: "your steam ID"
+Steam Community ID: "your steam community ID"
+LOADING AC VERSION : 1.16.4 (x64)
+```
+
+This is information about the steam profile AC is associated with. Make sure that you are logged in this profile when trying to play the game, to avoid connection and license issues. Your AC version can also be found here. If your game is legal, then this should be 1.16.4. If it is not legal then you will face issues you cannot fix in the future.
+
+### Video card information
+
+Scrolling a bit further down you can find this section:
+
+```ADAPTER DESCRIPTION
+DESCRIPTION: NVIDIA GeForce GTX 1060 3GB
+VIDEO MEM: 2988
+REVISION: 161
+```
+
+This is info about the GPU that AC is trying to use. Useful for when you are helping someone else with their game or if you have multiple GPUs.
+
+### Online server information
+
+Scrolling quite a bit further down, you will find this section:
+
+```[REMOTE]
+ACTIVE=0
+GUID=
+NAME=poop
+PASSWORD=
+REQUESTED_CAR=ks_porsche_panamera
+SERVER_HTTP_PORT=
+SERVER_IP=XX.XX.XXX.XX
+SERVER_NAME=
+SERVER_PORT=9800
+TEAM=
+__CM_EXTENDED=0
+__FEATURES=WEATHERFX_V1,CLIENT_MESSAGES,CUSTOM_UPDATE,SPECTATING_AWARE,LOWER_CLIENTS_SENDING_RATE
+```
+This shows info about the last server you tried to connect to. If you get crashes while joining a server, try singleplayer practice mode instead and then a different server.
+
+### The Crash
+
+This is what helps identify 90% of AC crashes. Scroll down until you find this section. Its near the end of the file.
+```DEBUG TIMER: INIT TRACK SPLINES:12759.735800
+DEBUG TIMER: TrackAvatar::initPhysics():12761.423400
+IDEAL LINE FROM AI LINE
+Kunos Simulazioni: CRITICAL ERROR
+ERROR: Reverb node does not exist:AC_REVERB_0
+
+CRASH in:
+OS-Version: 6.2.9200 () 0x100-0x1
+WARNING: MESH NONAME HAS 463896 vertices
+ERROR: SymGetSymFromAddr64, GetLastError: 487 (Address: 00007FF8296A477C)
+ERROR: SymGetLineFromAddr64, GetLastError: 487 (Address: 00007FF8296A477C)
+00007FF8296A477C (KERNELBASE): (filename not available): (function-name not available)
+ERROR: SymGetSymFromAddr64, GetLastError: 487 (Address: 00007FF82BB6485B)
+00007FF82BB6485B (ntdll): (filename not available): (function-name not available)
+```
+
+**What you are looking for is this "CRASH in:" line**. When you find that, look directly above it, past the gap in the log. The last thing written on the log before the gap is what caused the crash.
+
+In our example, it says:
+```Kunos Simulazioni: CRITICAL ERROR
+ERROR: Reverb node does not exist:AC_REVERB_0
+
+CRASH in:
+OS-Version: 6.2.9200 () 0x100-0x1
+WARNING: MESH NONAME HAS 463896 vertices
+```
+This means that this is a Missing Reverb Node error. 
