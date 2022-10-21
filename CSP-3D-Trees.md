@@ -45,6 +45,25 @@ Finally, add the tree list to the track's ext_config as follows:
 ```ini
 [TREES]
 LIST_0 = trees/treelist.txt
+LIST_1 = trees/treelist2.txt
+; ofc you can add as many as you like
+```
+There are some other ext_config parameters for trees that will be described later. For now, just confirm that your trees show in game.
+
+## Final steps
+Now that your trees are working, **you should run the track through the latest VAO Bakery** (I don't know if its been released publicly yet). The Bakery will recognize that you are using 3D trees and do a special bake for them. 
+**It will also compile the trees into a final .bin file, which loads faster and improves performance.**
+Obviously this is something you do at the very end. After the compilation, you can replace the tree lists in your ext_config with the compiled .bin, like so:
+```ini
+[TREES]
+COMPILED_LIST = compiled_trees.bin
+```
+There are also these parameters that can be added to the [TREES] section:
+```ini
+SURFACE_MATERIALS = tarmac, Concrete2Mat /This is a list of materials you can select which will force trees floating over or under these materials to stick to the surface. For most people, it will be used as a quick-fix of floating trees if you've placed your model's origin wrong but it has other uses. 
+SEASON_AUTUMN_0 = SEASON_AUTUMN ;I assume these are ways to change the trees during different seasons
+SEASON_WINTER_0 = SEASON_WINTER ;like for example getting rid of the leaves in the winter.
+SEASON_AUTUMN_1 = tree_pine?, 0 ;However I havent been able to make it work yet.
 ```
 
 # My method
@@ -62,6 +81,7 @@ A correct collection full of trees will look like this:
 ![](https://i.imgur.com/tvCHubN.png)
 
 Once you have all your trees placed, you need to **select them all and run the following script**:
+
 ```python
 import bpy
 import os 
@@ -70,21 +90,16 @@ import random
 from pathlib import Path
 
 home_dir = str(Path.home())
-desktop = str("\Desktop\srp_shibuyashinjuku_0_9_2_trees.txt")
+desktop = str(r"\Desktop\treelist.txt")
 print(home_dir)
 print(desktop)
 home_dir += desktop
 print(home_dir)
  
 treelist=open(home_dir ,'w')
-# tree_types = ['tree01.bin,tree02.bin,tree03.bin,tree04.bin'] <-- Here if you want you can put in  a list of .bin files and it'll randomly assign them to trees
 
-treelist.write('configure: size variance = 0.8, 1.2\n')
-treelist.write('configure: angle variance = 0, 360\n\n')
- 
 for obj in bpy.context.selected_objects:
     treetype = str(obj.name)
-#    treetype = random.choice(tree_types)
     sep = '.'
     treetype = treetype.split(sep, 1)[0] + '.bin'
     treelist.write('tree: ' + str(treetype) + '; ')
@@ -98,3 +113,46 @@ for obj in bpy.context.selected_objects:
 treelist.close()
 ```
 
+Now you will have a .txt file (treelist.txt if you havent renamed it in the code) on your desktop. That list is ready to go and you can use it as described above.
+
+Remember that the script does nothing but translate objects' origins to instructions for AC tree placement. That means that you could use any object in Blender, grab its vertices, make them into separate objects and export them as instructions for tree placement. 
+![](https://i.imgur.com/5ORurqO.png)
+
+##Version of the script for randomly assigned tree types
+
+If you dont care what kind of tree ends up where, you can use the version below to assign them at random. You need to type a list of the .bin files you have available in the `tree_types = ` table.
+
+```python
+import bpy
+import os 
+import math
+import random
+from pathlib import Path
+
+home_dir = str(Path.home())
+desktop = str("\Desktop\TreesList.txt")
+print(home_dir)
+print(desktop)
+home_dir += desktop
+print(home_dir)
+ 
+treelist=open(home_dir ,'w')
+tree_types = ["tree02.bin", "tree354235.bin"]
+
+treelist.write('configure: size variance = 0.8, 1.2\n')
+treelist.write('configure: angle variance = 0, 360\n\n')
+ 
+for obj in bpy.context.selected_objects:
+    treetype = random.choice(tree_types)
+    sep = '.'
+    treetype = treetype.split(sep, 1)[0] + '.bin'
+    treelist.write('tree: ' + str(treetype) + '; ')
+    treelist.write('pos=' + "{:.2f}".format(obj.location.x) + ', ' + "{:.2f}".format(obj.location.z) + ', ' + str(-1 * float("{:.2f}".format(obj.location.y))) + '; ')
+    angle = str(math.degrees(obj.rotation_euler[2]))
+    angle = angle.split(sep, 1)[0]
+    treelist.write('angle = ' + (str(angle)+'; '))
+    treelist.write('size = ' + "{:.2f}".format(obj.scale[0]))
+    treelist.write('\n')
+
+treelist.close()
+```
