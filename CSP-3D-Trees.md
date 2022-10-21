@@ -118,7 +118,7 @@ Now you will have a .txt file (treelist.txt if you havent renamed it in the code
 Remember that the script does nothing but translate objects' origins to instructions for AC tree placement. That means that you could use any object in Blender, grab its vertices, make them into separate objects and export them as instructions for tree placement. 
 ![](https://i.imgur.com/5ORurqO.png)
 
-##Version of the script for randomly assigned tree types
+##　Version of the script for randomly assigned tree types
 
 If you dont care what kind of tree ends up where, you can use the version below to assign them at random. You need to type a list of the .bin files you have available in the `tree_types = ` table.
 
