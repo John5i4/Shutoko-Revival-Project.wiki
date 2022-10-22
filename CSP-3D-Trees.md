@@ -4,12 +4,13 @@
 You need to understand how the system works. **The trees are not part of the track model**, they are their own 3D models that get loaded in coordinates we define in a file called the tree list.
 
 ## What you need
-* A 3D tree model. Ideally, more than one. The tree models are set up in a specific way that will be described below.
+* A 3D tree model. Ideally, more than one. The tree models are set up in a specific way that will be described below. It is OK if it has multiple materials.
 * A way to get coordinates of spots on your track where you want to have a tree. Personally, I made a Blender script that exports the coordinates of selected objects and writes them into a file. You can find it below.
 
 ## Setting up the tree models
 Trees need to be exported from your 3D modelling software of choice and then converted through Content Manager. For this to work:
 * Place the tree and all its LODs on the center of the world.
+* Assign **a diffuse and a normal texture** to the tree's materials. Its important that a normal map exists.
 * Place the tree's origin on the bottom, where it touches the ground. Make sure the LODs are aligned too.
 * Export as FBX as usual.
 * Open CM, go to Content > Tools > Tree Model Converter. Launch it, click "Convert Tree Model", open the FBX, it will convert, save as a .bin file as prompted. Tree model and textures will be packed in this .bin file. LODs will be assigned automatically based on triangle count.
