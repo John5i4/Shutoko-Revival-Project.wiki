@@ -61,7 +61,7 @@ COMPILED_LIST = compiled_trees.bin
 ```
 There are also these parameters that can be added to the [TREES] section:
 ```ini
-SURFACE_MATERIALS = tarmac, Concrete2Mat /This is a list of materials you can select which will force trees floating over or under these materials to stick to the surface. For most people, it will be used as a quick-fix of floating trees if you've placed your model's origin wrong but it has other uses. 
+SURFACE_MATERIALS = tarmac, Concrete2Mat ;This is a list of materials you can select which will force trees floating over or under these materials to stick to the surface. For most people, it will be used as a quick-fix of floating trees if you've placed your model's origin wrong but it has other uses. 
 SEASON_AUTUMN_0 = SEASON_AUTUMN ;I assume these are ways to change the trees during different seasons
 SEASON_WINTER_0 = SEASON_WINTER ;like for example getting rid of the leaves in the winter.
 SEASON_AUTUMN_1 = tree_pine?, 0 ;However I havent been able to make it work yet.
