@@ -23,9 +23,9 @@ Now you have at least one tree model that can be used.
 Apparently x4fab will be making an app/tool for placing trees but until then, getting their coordinates from your 3D app is also valid. (You can also get the coordinates of a spot to place a tree on through Object Inspector, this is OK for placing a few trees at most.)
 
 Once you have your coordinates, you need to put it in a .txt file called the tree list. A track can have multiple tree lists, which helps with large tracks like SRP. The format for the file is as follows:
-```
-configure: size variance = 0.8, 1.2 /Optional line. It adds a random size variation to your trees (min 0.8, max 1.2 times the model's actual size).
-configure: angle variance = 0, 360   /Optional line. It adds a random rotation variation to your trees (min 0, max 360 degrees from the model's actual rotation).
+```ini
+configure: size variance = 0.8, 1.2 ;Optional line. It adds a random size variation to your trees (min 0.8, max 1.2 times the model's actual size).
+configure: angle variance = 0, 360   ;Optional line. It adds a random rotation variation to your trees (min 0, max 360 degrees from the model's actual rotation).
 
 tree: populus3.bin; pos=-4598.23, 34.30, -6069.9; angle = 0; size = 0.48
 tree: Birch_River_Desktop_9B_Forest.bin; pos=-4558.35, 34.34, -6099.18; angle = -66; size = 0.57
@@ -35,7 +35,7 @@ tree: Birch_River_Desktop_8_Forest.bin; pos=-4513.63, 33.48, -6187.17; angle = -
 tree: Birch_River_Desktop_9B_Forest.bin; pos=-4512.43, 32.29, -6220.43; angle = 0; size = 0.70
 tree: Birch_River_Desktop_9B_Forest.bin; pos=-4544.41, 34.42, -6127.2; angle = -44; size = 0.66
 
-etc etc
+;etc, etc
 ```
 You get the idea. Each tree gets its own "tree:....." line, which has its .bin's name, position in the world, rotation and scale.
 
