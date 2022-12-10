@@ -131,7 +131,7 @@ import random
 from pathlib import Path
 
 home_dir = str(Path.home())
-desktop = str("\Desktop\treelist.txt")
+desktop = str(r"\Desktop\treelist.txt")
 print(home_dir)
 print(desktop)
 home_dir += desktop
