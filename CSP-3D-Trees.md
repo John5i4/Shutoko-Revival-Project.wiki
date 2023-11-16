@@ -62,10 +62,32 @@ COMPILED_LIST = compiled_trees.bin
 There are also these parameters that can be added to the [TREES] section:
 ```ini
 SURFACE_MATERIALS = tarmac, Concrete2Mat ;This is a list of materials you can select which will force trees floating over or under these materials to stick to the surface. For most people, it will be used as a quick-fix of floating trees if you've placed your model's origin wrong but it has other uses. 
-SEASON_AUTUMN_0 = SEASON_AUTUMN ;I assume these are ways to change the trees during different seasons
-SEASON_WINTER_0 = SEASON_WINTER ;like for example getting rid of the leaves in the winter.
-SEASON_AUTUMN_1 = tree_pine?, 0 ;However I havent been able to make it work yet.
+SEASON_AUTUMN_0 = SEASON_AUTUMN ;These are ways to change the trees during different seasons like making the snowy in winter
+SEASON_WINTER_0 = SEASON_WINTER
+SEASON_WINTER_1 = tree_pine?, 0
 ```
+
+These are used in combination with seasonal adjustment entries in your track's config. For example, lets say you have the following seasonal adjustment:
+```ini
+[CONDITION_...]
+NAME=SEASON_WINTER
+INPUT=YEAR_PROGRESS
+LUT=(|-1=0|0=0.75|0.075=1|0.2=0|0.8=0|0.9=0.5|1=0.75|)
+LAG=0
+```
+So your condition is named "SEASON_WINTER". You add SEASON_WINTER_0 = SEASON_WINTER to your [TREES] section to tell CSP that SEASON_WINTER is the winter season. The type is as so:
+``NAME_OF_SEASON_THAT_CSP_TREES_UNDERSTAND = NAME_OF_YOUR_CONDITION_FOR_THAT_SEASON``
+The names that CSP understands are:
+SEASON_AUTUMN_0, SEASON_WINTER_0, SEASON_SPRING_0 and SEASON_SUMMER_0
+Once you have added all the seasons you want, you need to add a second entry for each that will describe what materials are affected in that season.
+So, lets say you have this:
+```ini
+[TREES]
+COMPILED_LIST = compiled_trees.bin
+SEASON_AUTUMN_0 = SEASON_AUTUMN ;
+```
+You need to add:
+SEASON_AUTUMN_1 = list_of_materials_that_will_get_affected, 0
 
 # My method
 Here is how I do it. I will not get into too much detail, I will just tell you how to make it work so you can use the same method:
