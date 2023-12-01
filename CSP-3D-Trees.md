@@ -100,7 +100,8 @@ Here is how I do it. I will not get into too much detail, I will just tell you h
 Now while editing your track, you can load the trees.blend you created as an asset library ([Here's a tutorial](https://www.youtube.com/watch?v=01jcDvHpOmY)). Make a new collection where all the trees will go in and then just drag and drop the trees you want in the places you want. You can scale and rotate them too, my script will carry over those changes to the CSP tree list. **Do not apply transformations.**
 
 Check the names of the trees you are placing. They should be (original name of the tree) and if you have multiples of the same tree: a dot, then a number. Just like Blender usually names objects. Do not change the names or the script will not work.
-A correct collection full of trees will look like this: 
+A correct collection full of trees will look like this:
+ 
 ![](https://i.imgur.com/tvCHubN.png)
 
 Once you have all your trees placed, you need to **select them all and run the following script**:
