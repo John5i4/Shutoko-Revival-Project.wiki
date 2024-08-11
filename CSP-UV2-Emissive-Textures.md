@@ -19,7 +19,17 @@ There's three reasons:
 - Quality. Baked lights are calculated in the 3D/Rendering software of your choice. That means that you can do advanced lighting calculations that would be too expensive (for example shadows) or even impossible (caustics) for CSP and bake them on the texture. Granted, such fine details need a good amount of texels allocated to them but we'll get to that later.
 
 ## Visual example
-Lets say we
+Lets say we have this simple wall.
+
+![Simple wall](https://i.imgur.com/vjVMThk.png)
+
+The wall uses a single material, a single UV map and a simple tiled texture that you can see on the left side of the screenshot.
+It also has some things sticking out of it so we can better see how light interacts with it.
+
+Here is another angle.
+
+![Angle 2](https://i.imgur.com/6JcfiaI.png)
+
 
 
 # How do I do it?
