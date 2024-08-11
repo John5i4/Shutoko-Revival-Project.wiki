@@ -55,6 +55,18 @@ The process is actually quite simple to set up.
 - Export the object with the following settings:
 These are my standard recommended Blender to AC export settings with the only difference being the "Apply Transform" option is selected.
 - Run the object through KSeditor as usual. 
---Use any MultiMapEmissive shader
---Assign all your textures as usual. The model is still using UV1 so don't be alarmed if it looks weird when you turn on the emissive.
+- Use any MultiMapEmissive shader.
+- Assign all your textures as usual. The model is still using UV1 so don't be alarmed if it looks weird when you turn on the emissive.
+- Export from ksEditor.
+- Now go to Content Manager > Content > Tools. There's a UV2 tool. Click that and it will ask you for a KN5 file. Open the KN5 you exported earlier. The tool will process it and will make you save two files: A new KN5 and a .UV2 file. 
+- Overwrite the previous KN5. The .UV2 file will be saved at the same location. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
 
+This concludes the export process of a KN5 with UV2 in it. Next up, let's see how you can tell CSP to use that 2nd UV map. 
+
+Go in game and check your object.
+Open your track's config.ini and add the following:
+
+
+
+
+.....
