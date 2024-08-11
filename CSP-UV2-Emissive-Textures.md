@@ -62,6 +62,8 @@ Here are the steps. You can see them in more detail below.
 - Now go to Content Manager > Content > Tools. There's a UV2 tool. Run it, click "Pack UV2" and it will ask you for an FBX file. Open the FBX you exported earlier. The tool will process it and will make you save a new KN5.
 - Overwrite the previous KN5. A .UV2 file will be saved at the same location by the tool, automatically. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
 
+- Check [track config](#track-config) to continue.
+
 ## In more detail.
 
 - Add a new UV map to your object. I usually call it "UV2" but I think any name is valid.
@@ -96,9 +98,20 @@ These are my standard recommended Blender to AC export settings with the only di
 This concludes the export process of a KN5 with UV2 in it. Next up, let's see how you can tell CSP to use that 2nd UV map. 
 
 Go in game and check your object.
-Open your track's config.ini and add the following:
+It should look like this:
+![](https://i.imgur.com/cWwmZRd.png)
+Still using UV1. Mine is lit up because I gave emissive values to the shader but you can control it via config instead.
 
+## Track Config
 
+Now you gotta tell CSP to use UV2 with the object.
 
+```ini
+[SHADER_REPLACEMENT_...]
+MATERIALS = XXXXXXXXX ;Your material's name goes here
+MATERIAL_FLAG_1 = 1 ;This will tell CSP to use UV2
+```
+This is still a normal [SHADER_REPLACEMENT_...] btw. You can do with it whatever you'd normally do. Control emissives with conditions etc.
 
-.....
+Anyway, save the config and your object should look like this:
+![](https://i.imgur.com/LMxwfWz.png)
