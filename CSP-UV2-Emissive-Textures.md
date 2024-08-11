@@ -118,7 +118,7 @@ Now you gotta tell CSP to use UV2 with the object.
 MATERIALS = XXXXXXXXX ;Your material's name goes here
 MATERIAL_FLAG_1 = 1 ;This will tell CSP to use UV2
 ```
-This is still a normal [SHADER_REPLACEMENT_...] btw. You can do with it whatever you'd normally do. Control emissives with conditions etc.
+This is still a normal ```[SHADER_REPLACEMENT_...]``` btw. You can do with it whatever you'd normally do. Control emissives with conditions etc.
 
 Anyway, save the config and your object should look like this:
 
