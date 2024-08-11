@@ -4,7 +4,8 @@ Having an emissive map on UV2 means you can have two UV maps for the same object
 
 If all of that made sense, skip down to [How do I do it?](#how-do-i-do-it) for the tutorial.
 
-<details>
+<details><summary>Otherwise, expand this section for more info.</summary>
+
 # Baked lighting?
 This is just a fancy way to refer to an emissive map. The only difference is that instead of simple areas of light or no light, the map is calculated in 3D space by the renderer. All those calculations are then painted on the texture. It will make sense in the visual example later on. 
 
