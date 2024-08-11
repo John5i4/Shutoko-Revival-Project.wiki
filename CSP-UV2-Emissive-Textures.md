@@ -49,16 +49,48 @@ With UV2 you can ignore all those, use the simple tiled texture like you always 
 # How do I do it?
 
 The process is actually quite simple to set up.
+
+Here are the steps. You can see them in more detail below.
+- Add a new UV map to your object.
+- Unwrap your object again in a way that there's no overlap or stretching.
+- Bake your lightning to this new UV map. 
+- Export the object. Settings screenshot below. Very important.
+- Run the object through KSeditor as usual. 
+- Use any MultiMapEmissive shader.
+- Assign all your textures as usual.
+- Export from ksEditor.
+- Now go to Content Manager > Content > Tools. There's a UV2 tool. Run it, click "Pack UV2" and it will ask you for a KN5 file. Open the KN5 you exported earlier. The tool will process it and will make you save two files: A new KN5 and a .UV2 file. 
+- Overwrite the previous KN5. The .UV2 file will be saved at the same location. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
+
+## In more detail.
+
 - Add a new UV map to your object. I usually call it "UV2" but I think any name is valid.
+
+![](https://i.imgur.com/kebBUps.png)
+
 - Unwrap your object again in a way that there's no overlap or stretching. In blender, even "smart UV project will do. Ideally, allocate more texture space to faces that will receive the majority of the baked details. In our example, the front part of the wall and the small parts that stick out should get more texture space. The top and back of the wall is not hit by the light so it doesn't need much texture space. 
-- Bake your lightning to this new UV map. You can preview how the object will look in Assetto with the following shader node setup:
+- Bake your lightning to this new UV map. 
+
+![](https://i.imgur.com/Cs9Gc6q.png)
+
+OPTIONAL: You can preview how the object will look in Assetto with the following shader node setup. It might wash your colors out but its the emissive that matters. In game it'll be fine.
+
+![](https://i.imgur.com/8bkQTwY.png)
+
 - Export the object with the following settings:
-These are my standard recommended Blender to AC export settings with the only difference being the "Apply Transform" option is selected.
+
+![](https://i.imgur.com/5d96tGP.png)
+
+These are my standard recommended Blender to AC export settings with the only difference being the "Apply Transform" and "Triangulate Mesh" options are selected. You can also triangulate the mesh with a modifier or manually (or with whatever other method you wish).
+
 - Run the object through KSeditor as usual. 
 - Use any MultiMapEmissive shader.
 - Assign all your textures as usual. The model is still using UV1 so don't be alarmed if it looks weird when you turn on the emissive.
+
+![in Editor](https://i.imgur.com/LY8KVUx.png)
+
 - Export from ksEditor.
-- Now go to Content Manager > Content > Tools. There's a UV2 tool. Click that and it will ask you for a KN5 file. Open the KN5 you exported earlier. The tool will process it and will make you save two files: A new KN5 and a .UV2 file. 
+- Now go to Content Manager > Content > Tools. There's a UV2 tool. Run it, click "Pack UV2" and it will ask you for a KN5 file. Open the KN5 you exported earlier. The tool will process it and will make you save two files: A new KN5 and a .UV2 file. 
 - Overwrite the previous KN5. The .UV2 file will be saved at the same location. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
 
 This concludes the export process of a KN5 with UV2 in it. Next up, let's see how you can tell CSP to use that 2nd UV map. 
