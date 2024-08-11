@@ -38,4 +38,12 @@ The Cycles rendering engine did all the work and now we have some very realistic
 
 It was always possible to get this nice lighting painted on a texture and then used in Assetto Corsa, so lets skip over that process and instead explain what is new and improved when using UV2.
 
+## What is different now?
+
+Traditionally, baking textures means that you need to unwrap your mesh in such a way that there is absolutely no overlap or stretching. This means that you can't use tiled textures. You need to bake everything into a new texture with a new UV map. Subsequently, the clarity of the texture depends on it's resolution. When you have a complex, large objects that you want to bake, the texture size increases dramatically. We're talking 4K textures just to get a reasonable amount of clarity on the texture. And this is for all textures that your material is made of: diffuse, normal, specular... 
+
+The difference with UV2 is simple:
+Since you only bake lighting (emissive), then why bother with the diffuse, the normal, the specular or whatever other map you're using?
+With UV2 you can ignore all those, use the simple tiled texture like you always did and still have the baked lighting just on the emissive. So, that's a massive saving on texture size and an increase in quality.
+
 # How do I do it?
