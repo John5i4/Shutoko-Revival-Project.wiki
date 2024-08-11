@@ -30,6 +30,12 @@ Here is another angle.
 
 ![Angle 2](https://i.imgur.com/6JcfiaI.png)
 
+I have now switched to the rendered view, using Cycles in Blender and I added a point light in the place indicated by the 3D cursor. (This is a Blender light, it has nothing to do with CSP light sources)
+
+![](https://i.imgur.com/LSowBFD.png)
+
+The Cycles rendering engine did all the work and now we have some very realistic colors and lighting. 
+
 
 
 # How do I do it?
