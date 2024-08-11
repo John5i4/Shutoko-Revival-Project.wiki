@@ -4,4 +4,21 @@ Having an emissive map on UV2 means you can have two UV maps for the same object
 
 If all of that made sense, skip down to [How do I do it?](#how-do-i-do-it) for the tutorial.
 
+# Baked lighting?
+
+I will be using two terms to differentiate between the types of lighting:
+- CSP light sources - These are the lights that CSP spawns based on the track config, so any [LIGHT...] and [LIGHT_SERIES...] entries.
+- Baked lighting - This is the lights that are baked on the emissive texture.
+
+## Why bake lighting?
+
+There's three reasons:
+- Performance. CSP is pretty cool and all but you cannot use CSP light sources for everything. You will quickly hit the limit of lights that CSP can render at one time or at the very least you will waste performance rendering lights that the player will never interact with. Baked lights are just an emissive texture so they are much easier to render.
+- Visibility. CSP has a distance limit for rendering CSP light sources. So, if you have a buildings or something that you want to light up and be visible from a long distance away, you need to use an emissive texture instead, which is visible the moment the model itself spawns. Basically infinite range.
+- Quality. Baked lights are calculated in the 3D/Rendering software of your choice. That means that you can do advanced lighting calculations that would be too expensive (for example shadows) or even impossible (caustics) for CSP and bake them on the texture. Granted, such fine details need a good amount of texels allocated to them but we'll get to that later.
+
+## Visual example
+Lets say we
+
+
 # How do I do it?
