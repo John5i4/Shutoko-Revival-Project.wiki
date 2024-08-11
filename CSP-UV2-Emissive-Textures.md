@@ -59,8 +59,8 @@ Here are the steps. You can see them in more detail below.
 - Use any MultiMapEmissive shader.
 - Assign all your textures as usual.
 - Export from ksEditor.
-- Now go to Content Manager > Content > Tools. There's a UV2 tool. Run it, click "Pack UV2" and it will ask you for a KN5 file. Open the KN5 you exported earlier. The tool will process it and will make you save two files: A new KN5 and a .UV2 file. 
-- Overwrite the previous KN5. The .UV2 file will be saved at the same location. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
+- Now go to Content Manager > Content > Tools. There's a UV2 tool. Run it, click "Pack UV2" and it will ask you for an FBX file. Open the FBX you exported earlier. The tool will process it and will make you save a new KN5.
+- Overwrite the previous KN5. A .UV2 file will be saved at the same location by the tool, automatically. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
 
 ## In more detail.
 
@@ -90,8 +90,8 @@ These are my standard recommended Blender to AC export settings with the only di
 ![in Editor](https://i.imgur.com/LY8KVUx.png)
 
 - Export from ksEditor.
-- Now go to Content Manager > Content > Tools. There's a UV2 tool. Run it, click "Pack UV2" and it will ask you for a KN5 file. Open the KN5 you exported earlier. The tool will process it and will make you save two files: A new KN5 and a .UV2 file. 
-- Overwrite the previous KN5. The .UV2 file will be saved at the same location. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
+- Now go to Content Manager > Content > Tools. There's a UV2 tool. Run it, click "Pack UV2" and it will ask you for an FBX file. Open the FBX you exported earlier. The tool will process it and will make you save a new KN5.
+- Overwrite the previous KN5. A .UV2 file will be saved at the same location by the tool, automatically. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
 
 This concludes the export process of a KN5 with UV2 in it. Next up, let's see how you can tell CSP to use that 2nd UV map. 
 
