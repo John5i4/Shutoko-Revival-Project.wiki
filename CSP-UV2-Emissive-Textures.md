@@ -48,6 +48,8 @@ With UV2 you can ignore all those, use the simple tiled texture like you always 
 
 # How do I do it?
 
+## Quick tutorial
+
 The process is actually quite simple to set up.
 
 Here are the steps. You can see them in more detail below.
