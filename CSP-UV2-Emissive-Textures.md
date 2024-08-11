@@ -36,6 +36,6 @@ I have now switched to the rendered view, using Cycles in Blender and I added a 
 
 The Cycles rendering engine did all the work and now we have some very realistic colors and lighting. 
 
-
+It was always possible to get this nice lighting painted on a texture and then used in Assetto Corsa, so lets skip over that process and instead explain what is new and improved when using UV2.
 
 # How do I do it?
