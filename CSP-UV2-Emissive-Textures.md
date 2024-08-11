@@ -115,3 +115,7 @@ This is still a normal [SHADER_REPLACEMENT_...] btw. You can do with it whatever
 
 Anyway, save the config and your object should look like this:
 ![](https://i.imgur.com/LMxwfWz.png)
+
+# Drawbacks
+
+Right now I dont see a way to use this to light up objects that already have emissive maps. So, for example, a building with windows that use an emissive map to light up at night. You cannot use this method to make a spotlight light it up or something like that.
