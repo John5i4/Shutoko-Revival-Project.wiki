@@ -68,8 +68,7 @@ Here are the steps. You can see them in more detail below.
 - Now go to Content Manager > Content > Tools. There's a UV2 tool. Run it, click "Pack UV2" and it will ask you for an FBX file. Open the FBX you exported earlier. The tool will process it and will make you save a new KN5.
 - Overwrite the previous KN5. A .UV2 file will be saved at the same location by the tool, automatically. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
 
-- Check [track config](#track-config) to continue.
-
+<details><summary> Expand this for more info on those steps. </summary>
 ## In more detail.
 
 - Add a new UV map to your object. I usually call it "UV2" but I think any name is valid.
@@ -107,6 +106,7 @@ Go in game and check your object.
 It should look like this:
 ![](https://i.imgur.com/cWwmZRd.png)
 Still using UV1. Mine is lit up because I gave emissive values to the shader but you can control it via config instead.
+</details>
 
 ## Track Config
 
