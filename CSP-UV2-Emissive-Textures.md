@@ -69,6 +69,7 @@ Here are the steps. You can see them in more detail below.
 - Overwrite the previous KN5. A .UV2 file will be saved at the same location by the tool, automatically. Now your KN5 "knows" that it has a UV2. You can use that KN5 on your track as usual.
 
 <details><summary> Expand this for more info on those steps. </summary>
+
 ## In more detail.
 
 - Add a new UV map to your object. I usually call it "UV2" but I think any name is valid.
