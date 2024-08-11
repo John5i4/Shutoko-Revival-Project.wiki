@@ -4,6 +4,7 @@ Having an emissive map on UV2 means you can have two UV maps for the same object
 
 If all of that made sense, skip down to [How do I do it?](#how-do-i-do-it) for the tutorial.
 
+<details>
 # Baked lighting?
 This is just a fancy way to refer to an emissive map. The only difference is that instead of simple areas of light or no light, the map is calculated in 3D space by the renderer. All those calculations are then painted on the texture. It will make sense in the visual example later on. 
 
@@ -19,6 +20,7 @@ There's three reasons:
 - Quality. Baked lights are calculated in the 3D/Rendering software of your choice. That means that you can do advanced lighting calculations that would be too expensive (for example shadows) or even impossible (caustics) for CSP and bake them on the texture. Granted, such fine details need a good amount of texels allocated to them but we'll get to that later.
 
 ## Visual example
+
 Lets say we have this simple wall.
 
 ![Simple wall](https://i.imgur.com/vjVMThk.png)
@@ -45,6 +47,7 @@ Traditionally, baking textures means that you need to unwrap your mesh in such a
 The difference with UV2 is simple:
 Since you only bake lighting (emissive), then why bother with the diffuse, the normal, the specular or whatever other map you're using?
 With UV2 you can ignore all those, use the simple tiled texture like you always did and still have the baked lighting just on the emissive. So, that's a massive saving on texture size and an increase in quality.
+</details>
 
 # How do I do it?
 
