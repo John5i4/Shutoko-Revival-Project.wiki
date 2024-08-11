@@ -52,3 +52,9 @@ The process is actually quite simple to set up.
 - Add a new UV map to your object. I usually call it "UV2" but I think any name is valid.
 - Unwrap your object again in a way that there's no overlap or stretching. In blender, even "smart UV project will do. Ideally, allocate more texture space to faces that will receive the majority of the baked details. In our example, the front part of the wall and the small parts that stick out should get more texture space. The top and back of the wall is not hit by the light so it doesn't need much texture space. 
 - Bake your lightning to this new UV map. You can preview how the object will look in Assetto with the following shader node setup:
+- Export the object with the following settings:
+These are my standard recommended Blender to AC export settings with the only difference being the "Apply Transform" option is selected.
+- Run the object through KSeditor as usual. 
+--Use any MultiMapEmissive shader
+--Assign all your textures as usual. The model is still using UV1 so don't be alarmed if it looks weird when you turn on the emissive.
+
