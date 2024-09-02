@@ -7,6 +7,7 @@
 ## Important info for users
 * Minimum CSP Version 0.2.3 is needed
 ## Important info for server owners/communities
+* Users with the new track version will not be able to join servers that run an older version. Please update your servers to the latest version.
 ## Changelog
 ### New Areas 
 * Added Shibuya Crossing, Shibuya Station and surrounding area.
@@ -23,6 +24,11 @@
 ### Gameplay
 * Many collision fixes around the track.
 * Minimap now shows gaps on the fences between road directions. These can be used to quickly turn around.
+### Performance
+* Improved LOD distances for all objects on the track.
+* Reworked areas to take advantage of CSP's chunks optimization feature. Please check the [Important info for users](#important-info-for-users) section to see how to enable the setting.
+* Improved memory usage by removing some big textures.
+* Added track occluders to despawn unneeded objects.
 ### Misc
 * Support for Pure Gamma.
 * New track VAO, taking advantage of the Pure weather engine's features. Lighting in tunnels during the day vastly improved.
@@ -38,3 +44,7 @@ Some bugs from 0.9.3 PTB2
 Some floating aircraft warning lights in Yaesu
 Lack of collision on the blocked off Yaesu tunnel exits
 ___
+
+
+# F.A.Q
+* ## W
