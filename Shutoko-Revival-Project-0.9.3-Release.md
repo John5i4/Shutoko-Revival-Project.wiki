@@ -4,8 +4,9 @@
 1. Download the track from our [website](https://shutokorevivalproject.com/#download).
 2. Drag and drop the compressed archive on Content Manager.
 3. Install as prompted.
-## Important info for users
-* Minimum CSP Version 0.2.3 is needed
+## Important info for all users
+* Minimum CSP Version 0.2.3 is needed.
+* You will not be able to join servers that run an older version of the track. Please urge your favourite community to update their SRP track version.
 ## Important info for server owners/communities
 * Users with the new track version will not be able to join servers that run an older version. Please update your servers to the latest version.
 ## Changelog
