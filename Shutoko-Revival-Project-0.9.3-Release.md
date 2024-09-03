@@ -1,4 +1,4 @@
-# Welcome to the complete guide for Shutoko Revival Project v0.9.3
+# Shutoko Revival Project v0.9.3 Information
 ## Installation guide
 (CM's 7zip plugin is needed:)
 1. Download the track from our [website](https://shutokorevivalproject.com/#download).
@@ -10,6 +10,7 @@
 ## Important info for server owners/communities
 * Users with the new track version will not be able to join servers that run an older version. Please update your servers to the latest version.
 ## Changelog
+(These are the changes compared to 0.9.1 Stable. If you've been following our PTB releases, these points will be familiar.)
 ### New Areas 
 * Added Shibuya Crossing, Shibuya Station and surrounding area.
 * Added Yaesu Route (Route Y).
@@ -36,5 +37,12 @@
 * Fixed minimap alignment.
 * Added some easter eggs.
 
-# F.A.Q
-* ## ?
+## Extra info for content creators and curious users
+
+* This is the biggest update to SRP since Route 5 and 6 were added. For this reason we are bumping the track version from 0.9.1 to 0.9.3.
+* Both new areas are entirely made from scratch. This was only made possible by using photogrammetry data from Google Map's 3D coverage. This has been the single most valuable source of accurate data to model roads and scenery on. (None of Google's data is distributed with the SRP track. The data is used purely as reference to model on.) 
+![](https://i.imgur.com/Jcn7Yle.png)
+Photogrammetry also allowed us to see mistakes on the original roads made by Genki Software. We hope to be able to re-align parts of the track in the future to closer match reality.
+* The 3D trees are a feature of Custom Shaders Patch. Not only they look nice but they also work like other modern videogame trees that use LODs and eventually turn into 2D Billboards to improve performance. 
+![](https://i.imgur.com/Zr3gqEY.jpeg)
+FPS should generally be unaffected except from some areas where the camera can pass through/very close to multiple trees. 
