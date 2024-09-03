@@ -36,16 +36,5 @@
 * Fixed minimap alignment.
 * Added some easter eggs.
 
-
-____
-Delete once fixed:
-
-Known bugs
-Some bugs from 0.9.3 PTB2
-Some floating aircraft warning lights in Yaesu
-Lack of collision on the blocked off Yaesu tunnel exits
-___
-
-
 # F.A.Q
-* ## W
+* ## ?
