@@ -16,6 +16,7 @@
 4. Open `SRP 0.9.3.7z` with 7zip FM.
 5. Extract the ``content`` folder from SRP 0.9.3.7z to your main AC directory.
 
+If everything else fails, come to [the #help channel in our Discord.](https://discord.gg/shutokorevivalproject)
 </details>
 
 ## Important info for all users
