@@ -46,3 +46,10 @@ Photogrammetry also allowed us to see mistakes on the original roads made by Gen
 * The 3D trees are a feature of Custom Shaders Patch. Not only they look nice but they also work like other modern videogame trees that use LODs and eventually turn into 2D Billboards to improve performance. 
 ![](https://i.imgur.com/Zr3gqEY.jpeg)
 FPS should generally be unaffected except from some areas where the camera can pass through/very close to multiple trees. 
+
+## Thanks
+Thank you to all our users for the support and love you show for the project. It keeps us going.
+Thank you to all the 3rd parties that have shown an abundance of generocity and patience with us. You know who you are.
+Thank you to all the members of the SRP team that make this possible. I know progress was slow. Here's to more, faster and better new stuff.
+Thank you to all the individuals that helped with finding bugs, correcting mistakes and providing feedback on things outside the SRP's team expertise.
+Thank you to all the content creators that cover SRP. We are so proud to see our creations in your hands.
