@@ -22,6 +22,8 @@ If everything else fails, come to [the #help channel in our Discord.](https://di
 ## Important info for all users
 * Minimum CSP Version 0.2.3 is needed.
 * You will not be able to join servers that run an older version of the track. Please urge your favourite community to update their SRP track version.
+* In order to maximise performance out of this version of the track, you should change the following setting in Content Manger > Settings > Custom Shaders Patch > General Patch Options. In the "CPU Optimizations" area, select "Chunks Optimization - Advanced(Experimental).
+* If you have used other SRP versions in the past, you no longer need to tweak the "Far Plane" setting in Content Manger > Settings > Custom Shaders Patch > Graphics Adjustments. You may right-click it and reset it.
 ## Important info for server owners/communities
 * Users with the new track version will not be able to join servers that run an older version. Please update your servers to the latest version.
 ## Changelog
