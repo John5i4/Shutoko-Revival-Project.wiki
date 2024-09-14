@@ -2,8 +2,8 @@
 ## Installation guide
 ### Manual installation
 
-1. Remove any old version of SRP you might have installed: Go to your main assetto corsa folder (/steamapps/common/assettocorsa/content/tracks), find the `shuto_revival_project_beta` folder and delete it.
-2. Download the Stable Release 0.9.3 of the track from our [website](https://shutokorevivalproject.com/#download).
+1. Remove any old version of SRP you might have installed: Go to your main assetto corsa folder (`/steamapps/common/assettocorsa/content/tracks`), find the ``shuto_revival_project_beta`` folder and delete it.
+2. [Download the Stable Release 0.9.3 of the track from our website](https://shutokorevivalproject.com/#download).
 3. [Download 7zip](https://www.7-zip.org/a/7z2408-x64.exe) and install it.
 4. Open `SRP 0.9.3.7z` with 7zip FM.
 5. Extract the ``content`` folder from SRP 0.9.3.7z to your main AC directory.
