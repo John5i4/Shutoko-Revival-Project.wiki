@@ -1,14 +1,6 @@
 # Shutoko Revival Project v0.9.3 Information
 ## Installation guide
-### Simple installation with Content Manager:
-1. Remove any old version of SRP you might have installed: Go to your main assetto corsa folder (/steamapps/common/assettocorsa/content/tracks), find the `shuto_revival_project_beta` folder and delete it.
-2. Make sure you have installed the 7zip plugin for Content Manager in ``Settings > Content Manager > Plugins``. Its at the top.
-2. Download the Stable Release 0.9.3 of the track from our [website](https://shutokorevivalproject.com/#download).
-3. Drag and drop `SRP 0.9.3.7z` on Content Manager.
-4. Click "Install" on the burger menu on the top right.
-
-<details>
-<summary><h3>Detailed manual installation in case CM fails (click me) <h3></summary>
+### Manual installation
 
 1. Remove any old version of SRP you might have installed: Go to your main assetto corsa folder (/steamapps/common/assettocorsa/content/tracks), find the `shuto_revival_project_beta` folder and delete it.
 2. Download the Stable Release 0.9.3 of the track from our [website](https://shutokorevivalproject.com/#download).
@@ -16,8 +8,7 @@
 4. Open `SRP 0.9.3.7z` with 7zip FM.
 5. Extract the ``content`` folder from SRP 0.9.3.7z to your main AC directory.
 
-If everything else fails, come to [the #help channel in our Discord.](https://discord.gg/shutokorevivalproject)
-</details>
+If its not working, come to [the #help channel in our Discord.](https://discord.gg/shutokorevivalproject)
 
 ## Important info for all users
 * Minimum CSP Version 0.2.3 is needed.
