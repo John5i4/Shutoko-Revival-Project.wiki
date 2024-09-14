@@ -49,7 +49,6 @@ If everything else fails, come to [the #help channel in our Discord.](https://di
 * Improved memory usage by removing some big textures.
 * Added track occluders to despawn unneeded objects.
 ### Misc
-* Support for Pure Gamma.
 * New track VAO, taking advantage of the Pure weather engine's features. Lighting in tunnels during the day vastly improved.
 * Fixed minimap alignment.
 * Added some easter eggs.
