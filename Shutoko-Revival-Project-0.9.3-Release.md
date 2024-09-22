@@ -31,6 +31,7 @@ If its not working, come to [the #help channel in our Discord.](https://discord.
 * Many minor lighting and track config fixes.
 * Mt. Fuji and distant terrain should now be visible on default settings.
 * Fixed a bug that caused distant buildings to be blurry at night.
+* Added some screen-space lighting to some light sources
 ### Gameplay
 * Many collision fixes around the track.
 * Minimap now shows gaps on the fences between road directions. These can be used to quickly turn around.
