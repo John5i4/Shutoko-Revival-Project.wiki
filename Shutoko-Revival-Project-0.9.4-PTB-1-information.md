@@ -5,7 +5,7 @@
 2. (When it releases, of course): [Download the Public Testing Build version of the track from our website](https://shutokorevivalproject.com/#download).
 3. [Download 7zip](https://www.7-zip.org/a/7z2501-x64.exe) and install it.
 4. Open `SRP 0.9.4 PTB1.7z` with 7zip FM.
-5. Extract the ``content`` folder from SRP 0.9.4 PTB1.7z to your main AC directory.
+5. Extract the ``shutoko_revival_project_094_ptb1`` folder from SRP 0.9.4 PTB1.7z to your content/tracks directory.
 
 If its not working, come to [the #help channel in our Discord.](https://discord.gg/shutokorevivalproject)
 
