@@ -60,6 +60,10 @@ If its not working, come to [the #help channel in our Discord.](https://discord.
 * This is a Public Testing Build version, which means things are unfinished. We release this to get bug reports and let people play with things while we keep finish things up on our own time. If you have a bug to report, please check the [PTB Bug Reports thread](https://discord.com/channels/500246817833877505/1038520648256995348) on our Discord. You will be able to post there when the PTB is released.
 * The ExtraFX lighting for POIs included in this version was an feature that was added hastily just because it ran better than normal CSP lights and looked cool. I didnt consult with the rest of the team about the drawbacks so I didnt know about them until the last minute: Enabling ExtraFX incurs a big hit to framerate, so unfortunately, people who struggle with performance will have to turn it off and miss out on the visuals. It also excludes VR users. I will come up with an alternative in subsequent PTB versions.
 
+## Extra info for server hosts/community managers
+* AI traffic for this PTB can be found in the [AssettoServer Discord server](https://discord.com/channels/890676433746268231/929390922624532480/1452659894074343506)
+Join link: https://discord.gg/uXEXRcSkyz
+
 ### The new areas, explained
 
  - Yoyogi area: A group of non-expressway roads connecting Shibuya Crossing to Yoyogi Parking Area on the Shinjuku route. We hope the city streets will be a refreshing change from high speed expressway driving and perhaps enjoyable to drift through... In terms of development, there still is a lot to be done in this area, mainly regarding buildings and scenery. There are some bland areas that will be populated in future builds.
