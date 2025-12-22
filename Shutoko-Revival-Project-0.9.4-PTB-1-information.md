@@ -62,6 +62,7 @@ If its not working, come to [the #help channel in our Discord.](https://discord.
 
 ## Extra info for server hosts/community managers
 * AI traffic for this PTB can be found in the [AssettoServer Discord server](https://discord.com/channels/890676433746268231/929390922624532480/1452659894074343506)
+
 Join link: https://discord.gg/uXEXRcSkyz
 
 ### The new areas, explained
