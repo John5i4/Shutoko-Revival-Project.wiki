@@ -61,9 +61,9 @@ If its not working, come to [the #help channel in our Discord.](https://discord.
 * The ExtraFX lighting for POIs included in this version was an feature that was added hastily just because it ran better than normal CSP lights and looked cool. I didnt consult with the rest of the team about the drawbacks so I didnt know about them until the last minute: Enabling ExtraFX incurs a big hit to framerate, so unfortunately, people who struggle with performance will have to turn it off and miss out on the visuals. It also excludes VR users. I will come up with an alternative in subsequent PTB versions.
 
 ## Extra info for server hosts/community managers
-* AI traffic for this PTB can be found in the [AssettoServer Discord server](https://discord.com/channels/890676433746268231/929390922624532480/1452659894074343506)
+* The AI traffic splines for this PTB can be found in the [AssettoServer Discord server](https://discord.com/channels/890676433746268231/929390922624532480/1452659894074343506)
 
-Join link: https://discord.gg/uXEXRcSkyz
+Server join link: https://discord.gg/uXEXRcSkyz
 
 ### The new areas, explained
 
